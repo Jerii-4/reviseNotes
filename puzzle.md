@@ -1,0 +1,8 @@
+
+1. 3 bulb 1 switch- turn 1 on wait 5 minutes. then turn on 2 enter the room. if the bulb in on then switch 2, else bulb is hot then switch one. else switch 3.
+2. Bridge and torch- send 2 fast people first, then send back the fastest with the torch and give it over to the next fast people,then give the torch to the second fastest one as the 2 fastest come together again.
+3. 2 eggs 100 floors- find threshold then linear search. find x, the x(x-1), then x(x-1)(x-2)... here the floors is 100, so x is 14. if the egg breaks at 14 linear search through 1 to 13, if it breaks at 27 linear search it through 14 to 26 etc..
+4. fake coin- if there are 9 coins and one is fake and lighter, minimum number of weigh ins. make them into group of 3, weigh the 2 groups together. find the weights are same, the fake one's in pile 3 else find the less weighing pair and check weigh in number 2 i.e the 3 coins. weigh 2 coins, if they are same its the third coin else the less weighing coin in the second weighing.
+5. 3 L and 5 L jug find 4 L- first fill 5 L in jug 1, pour it to jug 2. jug 1 now has 2 L and jug 2 has 3 Ls. empty jug 2 and fill the jug 2 with jug 1 which is 2 Ls. now jug 2 has 2 Ls of water and jug 1 is clear. now fill jug 1 again and fill the jug 2 until its full making jug 1 with 4 Ls.
+6. Find angle between Hour and minute hand - use this equation (30 * H - 5.5 * M)
+7. Burning Rope- 2 ropes 60 unevenly minutes. burn the first rope 2 sides and 2nd rope one side. after the rope burns completely we find 30 minutes. the 2nd rope has finished 30 minute time mark. and 30 minutes remaining. now light the other end which then burns in 15 minutes which makes it 45 minutes.
